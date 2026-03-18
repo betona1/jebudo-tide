@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Simplified monochrome: parting sea + road + sun -->
+
+    <!-- Left sea -->
+    <path
+        android:pathData="M18,44 C22,40 30,36 36,40 C42,44 40,52 36,58 C32,64 24,68 20,72 C16,76 18,82 22,84 L18,84 Z"
+        android:fillColor="#000000" />
+
+    <!-- Right sea -->
+    <path
+        android:pathData="M90,44 C86,40 78,36 72,40 C66,44 68,52 72,58 C76,64 84,68 88,72 C92,76 90,82 86,84 L90,84 Z"
+        android:fillColor="#000000" />
+
+    <!-- Sea road -->
+    <path
+        android:pathData="M48,38 L60,38 L62,84 L46,84 Z"
+        android:fillColor="#000000"
+        android:fillAlpha="0.3" />
+
+    <!-- Wave foam left -->
+    <path
+        android:pathData="M38,46 Q42,42 46,46"
+        android:strokeColor="#000000"
+        android:strokeWidth="1.5"
+        android:fillColor="#00000000" />
+    <path
+        android:pathData="M34,56 Q39,52 44,56"
+        android:strokeColor="#000000"
+        android:strokeWidth="1.2"
+        android:fillColor="#00000000" />
+
+    <!-- Wave foam right -->
+    <path
+        android:pathData="M62,46 Q66,42 70,46"
+        android:strokeColor="#000000"
+        android:strokeWidth="1.5"
+        android:fillColor="#00000000" />
+    <path
+        android:pathData="M64,56 Q69,52 74,56"
+        android:strokeColor="#000000"
+        android:strokeWidth="1.2"
+        android:fillColor="#00000000" />
+
+    <!-- Sun -->
+    <path
+        android:pathData="M54,20 m-5,0 a5,5 0 1,0 10,0 a5,5 0 1,0 -10,0"
+        android:fillColor="#000000" />
+
+    <!-- Sun rays -->
+    <path
+        android:pathData="M54,12 L54,14"
+        android:strokeColor="#000000"
+        android:strokeWidth="1.2"
+        android:fillColor="#00000000" />
+    <path
+        android:pathData="M46,15 L47.5,16.5"
+        android:strokeColor="#000000"
+        android:strokeWidth="1"
+        android:fillColor="#00000000" />
+    <path
+        android:pathData="M62,15 L60.5,16.5"
+        android:strokeColor="#000000"
+        android:strokeWidth="1"
+        android:fillColor="#00000000" />
+</vector>

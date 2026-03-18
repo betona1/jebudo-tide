@@ -1,0 +1,109 @@
+package com.betona.jebudo.ui.calendar
+
+import androidx.lifecycle.ViewModel
+import androidx.lifecycle.viewModelScope
+import com.betona.jebudo.alarm.AlarmScheduler
+import com.betona.jebudo.data.model.DayWeather
+import com.betona.jebudo.data.model.TideAlarm
+import com.betona.jebudo.data.model.TideEntry
+import com.betona.jebudo.data.repository.AlarmRepository
+import com.betona.jebudo.data.repository.TideRepository
+import com.betona.jebudo.data.repository.WeatherRepository
+import com.betona.jebudo.domain.TideCalculator
+import dagger.hilt.android.lifecycle.HiltViewModel
+import kotlinx.coroutines.flow.MutableStateFlow
+import kotlinx.coroutines.flow.StateFlow
+import kotlinx.coroutines.flow.asStateFlow
+import kotlinx.coroutines.launch
+import java.util.Calendar
+import javax.inject.Inject
+
+enum class CalendarViewMode { CALENDAR, LIST, EXPANDED, SENIOR }
+
+data class CalendarUiState(
+    val year: Int = Calendar.getInstance().get(Calendar.YEAR),
+    val month: Int = Calendar.getInstance().get(Calendar.MONTH) + 1,
+    val monthEntries: List<TideEntry> = emptyList(),
+    val selectedEntry: TideEntry? = null,
+    val viewMode: CalendarViewMode = CalendarViewMode.CALENDAR,
+    val weatherMap: Map<String, DayWeather> = emptyMap()
+)
+
+@HiltViewModel
+class CalendarViewModel @Inject constructor(
+    private val tideRepository: TideRepository,
+    private val alarmRepository: AlarmRepository,
+    private val alarmScheduler: AlarmScheduler,
+    private val weatherRepository: WeatherRepository
+) : ViewModel() {
+
+    private val _uiState = MutableStateFlow(CalendarUiState())
+    val uiState: StateFlow<CalendarUiState> = _uiState.asStateFlow()
+
+    init {
+        loadMonth()
+        loadWeather()
+    }
+
+    private fun loadMonth() {
+        val state = _uiState.value
+        val entries = tideRepository.getMonthEntries(state.year, state.month)
+        _uiState.value = state.copy(monthEntries = entries)
+    }
+
+    private fun loadWeather() {
+        viewModelScope.launch {
+            val forecast = weatherRepository.getWeekForecast()
+            val map = forecast.associateBy { it.date }
+            _uiState.value = _uiState.value.copy(weatherMap = map)
+        }
+    }
+
+    fun navigateMonth(delta: Int) {
+        val state = _uiState.value
+        var newMonth = state.month + delta
+        var newYear = state.year
+        if (newMonth > 12) { newMonth = 1; newYear++ }
+        if (newMonth < 1) { newMonth = 12; newYear-- }
+        _uiState.value = state.copy(year = newYear, month = newMonth, selectedEntry = null)
+        loadMonth()
+    }
+
+    fun selectDate(entry: TideEntry) {
+        _uiState.value = _uiState.value.copy(selectedEntry = entry)
+    }
+
+    fun clearSelection() {
+        _uiState.value = _uiState.value.copy(selectedEntry = null)
+    }
+
+    fun setViewMode(mode: CalendarViewMode) {
+        _uiState.value = _uiState.value.copy(viewMode = mode)
+    }
+
+    fun setAlarm(session: Int, type: String, offsetMinutes: Int, soundId: String) {
+        val entry = _uiState.value.selectedEntry ?: return
+        val targetTime = when {
+            session == 1 && type == "open" -> entry.s1Open
+            session == 1 && type == "close" -> entry.s1Close
+            session == 2 && type == "open" -> entry.s2Open
+            session == 2 && type == "close" -> entry.s2Close
+            else -> null
+        } ?: return
+
+        viewModelScope.launch {
+            val alarm = TideAlarm(
+                id = TideCalculator.makeAlarmId(entry.date, session, type, offsetMinutes),
+                date = entry.date,
+                session = session,
+                type = type,
+                targetTime = targetTime,
+                offsetMinutes = offsetMinutes,
+                triggerTimeMillis = TideCalculator.calcTriggerTimeMillis(entry.date, targetTime, offsetMinutes),
+                soundId = soundId
+            )
+            alarmRepository.upsertAlarm(alarm)
+            alarmScheduler.schedule(alarm)
+        }
+    }
+}

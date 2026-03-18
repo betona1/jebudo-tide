@@ -1,0 +1,25 @@
+{
+  "name": "낙조횟집",
+  "tagline": "낙조를 바라보며 싱싱한 해산물을 즐기세요",
+  "address": "경기 화성시 서신면 해안길 300",
+  "address_jibun": "경기 화성시 서신면 제부리 190-47",
+  "phone": "031-357-6200",
+  "naver_place_id": "36072225",
+  "hours": "11:00~21:00 (연중무휴)",
+  "parking": "주차 가능 (약 20대)",
+  "rating": 4.5,
+  "years": 20,
+  "menu": [
+    { "name": "A 활어회+조개구이,찜+칼국수 (2인)", "category": "세트", "price": 90000, "featured": true, "desc": "대표 메뉴" },
+    { "name": "조개 (구이,찜) 2인", "category": "세트", "price": 60000, "featured": true, "desc": "대표 메뉴" },
+    { "name": "B 조개구이,찜+새우+바지락칼국수 (2인)", "category": "세트", "price": 70000, "featured": false, "desc": "" },
+    { "name": "C 조개구이,찜+칼국수 (2인)", "category": "세트", "price": 60000, "featured": false, "desc": "" },
+    { "name": "석화찜", "category": "찜", "price": 35000, "featured": false, "desc": "" },
+    { "name": "물회", "category": "회", "price": 25000, "featured": false, "desc": "" },
+    { "name": "회덮밥", "category": "회", "price": 20000, "featured": false, "desc": "" },
+    { "name": "해물칼국수", "category": "면", "price": 20000, "featured": false, "desc": "2인 이상 주문 가능" },
+    { "name": "바지락 칼국수", "category": "면", "price": 10000, "featured": false, "desc": "" }
+  ],
+  "menu_notice": "메뉴 항목과 가격은 매장 사정에 따라 다를 수 있습니다",
+  "events": []
+}

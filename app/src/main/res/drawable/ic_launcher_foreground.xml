@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- === Sea Road (모세의 길 - parting sea path) === -->
+    <!-- Left wave -->
+    <path
+        android:pathData="M18,52 Q28,42 33,48 Q38,54 33,62 Q28,70 22,64 Q16,58 18,52 Z"
+        android:fillColor="#64B5F6"
+        android:fillAlpha="0.7" />
+
+    <!-- Right wave -->
+    <path
+        android:pathData="M90,52 Q80,42 75,48 Q70,54 75,62 Q80,70 86,64 Q92,58 90,52 Z"
+        android:fillColor="#64B5F6"
+        android:fillAlpha="0.7" />
+
+    <!-- Left sea body (갈라진 바다 왼쪽) -->
+    <path
+        android:pathData="M18,44 C22,40 30,36 36,40 C42,44 40,52 36,58 C32,64 24,68 20,72 C16,76 18,82 22,84 L18,84 L18,44 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="18"
+                android:startY="44"
+                android:endX="36"
+                android:endY="84">
+                <item android:color="#FF42A5F5" android:offset="0.0" />
+                <item android:color="#FF1E88E5" android:offset="0.5" />
+                <item android:color="#FF1565C0" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Right sea body (갈라진 바다 오른쪽) -->
+    <path
+        android:pathData="M90,44 C86,40 78,36 72,40 C66,44 68,52 72,58 C76,64 84,68 88,72 C92,76 90,82 86,84 L90,84 L90,44 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="90"
+                android:startY="44"
+                android:endX="72"
+                android:endY="84">
+                <item android:color="#FF42A5F5" android:offset="0.0" />
+                <item android:color="#FF1E88E5" android:offset="0.5" />
+                <item android:color="#FF1565C0" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Sea road path (바닷길 - the parted road) -->
+    <path
+        android:pathData="M48,38 L60,38 L62,84 L46,84 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="54"
+                android:startY="38"
+                android:endX="54"
+                android:endY="84">
+                <item android:color="#FFE8D5A3" android:offset="0.0" />
+                <item android:color="#FFC9A96E" android:offset="0.5" />
+                <item android:color="#FFB8956A" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Road center line (길 중앙선) -->
+    <path
+        android:pathData="M53,42 L55,42 L55.5,80 L52.5,80 Z"
+        android:fillColor="#D4B483"
+        android:fillAlpha="0.5" />
+
+    <!-- Spray/foam left (파도 거품 왼쪽) -->
+    <path
+        android:pathData="M38,46 Q42,42 46,46"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.5"
+        android:strokeAlpha="0.6"
+        android:fillColor="#00000000" />
+
+    <path
+        android:pathData="M34,56 Q39,52 44,56"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.2"
+        android:strokeAlpha="0.5"
+        android:fillColor="#00000000" />
+
+    <path
+        android:pathData="M36,66 Q40,63 44,66"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1"
+        android:strokeAlpha="0.4"
+        android:fillColor="#00000000" />
+
+    <!-- Spray/foam right (파도 거품 오른쪽) -->
+    <path
+        android:pathData="M62,46 Q66,42 70,46"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.5"
+        android:strokeAlpha="0.6"
+        android:fillColor="#00000000" />
+
+    <path
+        android:pathData="M64,56 Q69,52 74,56"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.2"
+        android:strokeAlpha="0.5"
+        android:fillColor="#00000000" />
+
+    <path
+        android:pathData="M64,66 Q68,63 72,66"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1"
+        android:strokeAlpha="0.4"
+        android:fillColor="#00000000" />
+
+    <!-- Sunset glow (석양 빛) -->
+    <path
+        android:pathData="M42,26 A12,12 0 0 1 66,26"
+        android:fillColor="#00000000" />
+
+    <path
+        android:pathData="M54,20 m-10,0 a10,10 0 1,0 20,0 a10,10 0 1,0 -20,0">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="radial"
+                android:centerX="54"
+                android:centerY="20"
+                android:gradientRadius="14">
+                <item android:color="#40FF8F00" android:offset="0.0" />
+                <item android:color="#20FFB74D" android:offset="0.5" />
+                <item android:color="#00FFB74D" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Sun (태양) -->
+    <path
+        android:pathData="M54,20 m-5,0 a5,5 0 1,0 10,0 a5,5 0 1,0 -10,0">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="radial"
+                android:centerX="54"
+                android:centerY="20"
+                android:gradientRadius="6">
+                <item android:color="#FFFFB74D" android:offset="0.0" />
+                <item android:color="#FFFF8F00" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Sun rays -->
+    <path
+        android:pathData="M54,12 L54,14"
+        android:strokeColor="#FFB74D"
+        android:strokeWidth="1.2"
+        android:strokeAlpha="0.7"
+        android:fillColor="#00000000" />
+    <path
+        android:pathData="M46,15 L47.5,16.5"
+        android:strokeColor="#FFB74D"
+        android:strokeWidth="1"
+        android:strokeAlpha="0.5"
+        android:fillColor="#00000000" />
+    <path
+        android:pathData="M62,15 L60.5,16.5"
+        android:strokeColor="#FFB74D"
+        android:strokeWidth="1"
+        android:strokeAlpha="0.5"
+        android:fillColor="#00000000" />
+
+</vector>

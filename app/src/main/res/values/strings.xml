@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">제부로</string>
+    <string name="tab_home">홈</string>
+    <string name="tab_calendar">캘린더</string>
+    <string name="tab_restaurant">맛집</string>
+    <string name="tab_info">관광</string>
+</resources>

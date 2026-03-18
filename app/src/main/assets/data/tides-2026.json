@@ -1,0 +1,3663 @@
+{
+  "year": 2026,
+  "source": "화성시청",
+  "source_url": "https://www.hscity.go.kr/www/jebudo/BD_selectPassingTime.do",
+  "verified_with": "https://www.hu.or.kr/etc/1035/cal.do",
+  "license": "공공누리",
+  "contact": "제부도관리사무소 031-355-3924",
+  "updated_at": "2026-03-17",
+  "note": "s1=1차통행, s2=2차통행. 하루 최대 2번 열림. s1_from_prev=전날연속, s2_to_next=익일연속, is_allday=상시통행",
+  "total_days": 365,
+  "data": [
+    {
+      "date": "2026-01-01",
+      "s1_open": "00:00",
+      "s1_close": "13:56",
+      "s2_open": "15:56",
+      "s2_close": "23:59",
+      "is_allday": false,
+      "s1_from_prev": true,
+      "s2_to_next": true
+    },
+    {
+      "date": "2026-01-02",
+      "s1_open": "00:00",
+      "s1_close": "14:31",
+      "s2_open": "17:20",
+      "s2_close": "23:59",
+      "is_allday": false,
+      "s1_from_prev": true,
+      "s2_to_next": true
+    },
+    {
+      "date": "2026-01-03",
+      "s1_open": "00:00",
+      "s1_close": "15:13",
+      "s2_open": "18:27",
+      "s2_close": "23:59",
+      "is_allday": false,
+      "s1_from_prev": true,
+      "s2_to_next": true
+    },
+    {
+      "date": "2026-01-04",
+      "s1_open": "00:00",
+      "s1_close": "15:58",
+      "s2_open": "19:22",
+      "s2_close": "05:30",
+      "is_allday": false,
+      "s1_from_prev": true,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-01-05",
+      "s1_open": "06:03",
+      "s1_close": "16:44",
+      "s2_open": "20:07",
+      "s2_close": "06:01",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-01-06",
+      "s1_open": "07:01",
+      "s1_close": "17:29",
+      "s2_open": "20:43",
+      "s2_close": "06:44",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-01-07",
+      "s1_open": "07:42",
+      "s1_close": "18:16",
+      "s2_open": "21:09",
+      "s2_close": "23:59",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": true
+    },
+    {
+      "date": "2026-01-08",
+      "s1_open": "00:00",
+      "s1_close": "19:09",
+      "s2_open": "21:24",
+      "s2_close": "23:59",
+      "is_allday": false,
+      "s1_from_prev": true,
+      "s2_to_next": true
+    },
+    {
+      "date": "2026-01-09",
+      "s1_open": "00:00",
+      "s1_close": "20:08",
+      "s2_open": "21:10",
+      "s2_close": "23:59",
+      "is_allday": false,
+      "s1_from_prev": true,
+      "s2_to_next": true
+    },
+    {
+      "date": "2026-01-10",
+      "s1_open": null,
+      "s1_close": null,
+      "s2_open": null,
+      "s2_close": null,
+      "is_allday": true,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-01-11",
+      "s1_open": null,
+      "s1_close": null,
+      "s2_open": null,
+      "s2_close": null,
+      "is_allday": true,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-01-12",
+      "s1_open": null,
+      "s1_close": null,
+      "s2_open": null,
+      "s2_close": null,
+      "is_allday": true,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-01-13",
+      "s1_open": null,
+      "s1_close": null,
+      "s2_open": null,
+      "s2_close": null,
+      "is_allday": true,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-01-14",
+      "s1_open": null,
+      "s1_close": null,
+      "s2_open": null,
+      "s2_close": null,
+      "is_allday": true,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-01-15",
+      "s1_open": null,
+      "s1_close": null,
+      "s2_open": null,
+      "s2_close": null,
+      "is_allday": true,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-01-16",
+      "s1_open": null,
+      "s1_close": null,
+      "s2_open": null,
+      "s2_close": null,
+      "is_allday": true,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-01-17",
+      "s1_open": "00:00",
+      "s1_close": "15:50",
+      "s2_open": "16:46",
+      "s2_close": "23:59",
+      "is_allday": false,
+      "s1_from_prev": true,
+      "s2_to_next": true
+    },
+    {
+      "date": "2026-01-18",
+      "s1_open": "00:00",
+      "s1_close": "15:53",
+      "s2_open": "17:56",
+      "s2_close": "23:59",
+      "is_allday": false,
+      "s1_from_prev": true,
+      "s2_to_next": true
+    },
+    {
+      "date": "2026-01-19",
+      "s1_open": "00:00",
+      "s1_close": "16:13",
+      "s2_open": "18:44",
+      "s2_close": "23:59",
+      "is_allday": false,
+      "s1_from_prev": true,
+      "s2_to_next": true
+    },
+    {
+      "date": "2026-01-20",
+      "s1_open": "00:00",
+      "s1_close": "16:40",
+      "s2_open": "19:24",
+      "s2_close": "23:59",
+      "is_allday": false,
+      "s1_from_prev": true,
+      "s2_to_next": true
+    },
+    {
+      "date": "2026-01-21",
+      "s1_open": "00:00",
+      "s1_close": "17:09",
+      "s2_open": "19:59",
+      "s2_close": "06:19",
+      "is_allday": false,
+      "s1_from_prev": true,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-01-22",
+      "s1_open": "07:12",
+      "s1_close": "17:43",
+      "s2_open": "20:29",
+      "s2_close": "06:49",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-01-23",
+      "s1_open": "07:53",
+      "s1_close": "18:21",
+      "s2_open": "20:55",
+      "s2_close": "07:31",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-01-24",
+      "s1_open": "08:25",
+      "s1_close": "19:10",
+      "s2_open": "21:14",
+      "s2_close": "23:59",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": true
+    },
+    {
+      "date": "2026-01-25",
+      "s1_open": "00:00",
+      "s1_close": "20:33",
+      "s2_open": "21:07",
+      "s2_close": "23:59",
+      "is_allday": false,
+      "s1_from_prev": true,
+      "s2_to_next": true
+    },
+    {
+      "date": "2026-01-26",
+      "s1_open": null,
+      "s1_close": null,
+      "s2_open": null,
+      "s2_close": null,
+      "is_allday": true,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-01-27",
+      "s1_open": null,
+      "s1_close": null,
+      "s2_open": null,
+      "s2_close": null,
+      "is_allday": true,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-01-28",
+      "s1_open": null,
+      "s1_close": null,
+      "s2_open": null,
+      "s2_close": null,
+      "is_allday": true,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-01-29",
+      "s1_open": null,
+      "s1_close": null,
+      "s2_open": null,
+      "s2_close": null,
+      "is_allday": true,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-01-30",
+      "s1_open": null,
+      "s1_close": null,
+      "s2_open": null,
+      "s2_close": null,
+      "is_allday": true,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-01-31",
+      "s1_open": "00:00",
+      "s1_close": "14:45",
+      "s2_open": "17:08",
+      "s2_close": "23:59",
+      "is_allday": false,
+      "s1_from_prev": true,
+      "s2_to_next": true
+    },
+    {
+      "date": "2026-02-01",
+      "s1_open": "00:00",
+      "s1_close": "15:17",
+      "s2_open": "18:19",
+      "s2_close": "23:59",
+      "is_allday": false,
+      "s1_from_prev": true,
+      "s2_to_next": true
+    },
+    {
+      "date": "2026-02-02",
+      "s1_open": "00:00",
+      "s1_close": "15:53",
+      "s2_open": "19:10",
+      "s2_close": "04:48",
+      "is_allday": false,
+      "s1_from_prev": true,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-02-03",
+      "s1_open": "06:28",
+      "s1_close": "16:31",
+      "s2_open": "19:49",
+      "s2_close": "05:16",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-02-04",
+      "s1_open": "07:19",
+      "s1_close": "17:09",
+      "s2_open": "20:18",
+      "s2_close": "05:49",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-02-05",
+      "s1_open": "07:58",
+      "s1_close": "17:47",
+      "s2_open": "20:39",
+      "s2_close": "06:28",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-02-06",
+      "s1_open": "08:27",
+      "s1_close": "18:30",
+      "s2_open": "20:52",
+      "s2_close": "07:16",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-02-07",
+      "s1_open": "08:43",
+      "s1_close": "19:27",
+      "s2_open": "20:48",
+      "s2_close": "23:59",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": true
+    },
+    {
+      "date": "2026-02-08",
+      "s1_open": null,
+      "s1_close": null,
+      "s2_open": null,
+      "s2_close": null,
+      "is_allday": true,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-02-09",
+      "s1_open": null,
+      "s1_close": null,
+      "s2_open": null,
+      "s2_close": null,
+      "is_allday": true,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-02-10",
+      "s1_open": null,
+      "s1_close": null,
+      "s2_open": null,
+      "s2_close": null,
+      "is_allday": true,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-02-11",
+      "s1_open": null,
+      "s1_close": null,
+      "s2_open": null,
+      "s2_close": null,
+      "is_allday": true,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-02-12",
+      "s1_open": null,
+      "s1_close": null,
+      "s2_open": null,
+      "s2_close": null,
+      "is_allday": true,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-02-13",
+      "s1_open": null,
+      "s1_close": null,
+      "s2_open": null,
+      "s2_close": null,
+      "is_allday": true,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-02-14",
+      "s1_open": null,
+      "s1_close": null,
+      "s2_open": null,
+      "s2_close": null,
+      "is_allday": true,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-02-15",
+      "s1_open": null,
+      "s1_close": null,
+      "s2_open": null,
+      "s2_close": null,
+      "is_allday": true,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-02-16",
+      "s1_open": "00:00",
+      "s1_close": "15:35",
+      "s2_open": "17:37",
+      "s2_close": "23:59",
+      "is_allday": false,
+      "s1_from_prev": true,
+      "s2_to_next": true
+    },
+    {
+      "date": "2026-02-17",
+      "s1_open": "00:00",
+      "s1_close": "15:49",
+      "s2_open": "18:29",
+      "s2_close": "04:41",
+      "is_allday": false,
+      "s1_from_prev": true,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-02-18",
+      "s1_open": "05:59",
+      "s1_close": "16:14",
+      "s2_open": "19:09",
+      "s2_close": "04:54",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-02-19",
+      "s1_open": "06:55",
+      "s1_close": "16:44",
+      "s2_open": "19:43",
+      "s2_close": "05:19",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-02-20",
+      "s1_open": "07:39",
+      "s1_close": "17:17",
+      "s2_open": "20:12",
+      "s2_close": "05:50",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-02-21",
+      "s1_open": "08:18",
+      "s1_close": "17:56",
+      "s2_open": "20:35",
+      "s2_close": "06:29",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-02-22",
+      "s1_open": "08:51",
+      "s1_close": "18:46",
+      "s2_open": "20:51",
+      "s2_close": "07:20",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-02-23",
+      "s1_open": "09:18",
+      "s1_close": "23:59",
+      "s2_open": null,
+      "s2_close": null,
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": true
+    },
+    {
+      "date": "2026-02-24",
+      "s1_open": null,
+      "s1_close": null,
+      "s2_open": null,
+      "s2_close": null,
+      "is_allday": true,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-02-25",
+      "s1_open": null,
+      "s1_close": null,
+      "s2_open": null,
+      "s2_close": null,
+      "is_allday": true,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-02-26",
+      "s1_open": null,
+      "s1_close": null,
+      "s2_open": null,
+      "s2_close": null,
+      "is_allday": true,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-02-27",
+      "s1_open": null,
+      "s1_close": null,
+      "s2_open": null,
+      "s2_close": null,
+      "is_allday": true,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-02-28",
+      "s1_open": null,
+      "s1_close": null,
+      "s2_open": null,
+      "s2_close": null,
+      "is_allday": true,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-03-01",
+      "s1_open": "00:00",
+      "s1_close": "14:46",
+      "s2_open": "16:57",
+      "s2_close": "23:59",
+      "is_allday": false,
+      "s1_from_prev": true,
+      "s2_to_next": true
+    },
+    {
+      "date": "2026-03-02",
+      "s1_open": "00:00",
+      "s1_close": "15:09",
+      "s2_open": "18:01",
+      "s2_close": "03:55",
+      "is_allday": false,
+      "s1_from_prev": true,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-03-03",
+      "s1_open": "05:33",
+      "s1_close": "15:40",
+      "s2_open": "18:44",
+      "s2_close": "04:11",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-03-04",
+      "s1_open": "06:32",
+      "s1_close": "16:13",
+      "s2_open": "19:15",
+      "s2_close": "04:38",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-03-05",
+      "s1_open": "07:14",
+      "s1_close": "16:47",
+      "s2_open": "19:39",
+      "s2_close": "05:09",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-03-06",
+      "s1_open": "07:48",
+      "s1_close": "17:23",
+      "s2_open": "19:57",
+      "s2_close": "05:42",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-03-07",
+      "s1_open": "08:14",
+      "s1_close": "18:03",
+      "s2_open": "20:08",
+      "s2_close": "06:22",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-03-08",
+      "s1_open": "08:32",
+      "s1_close": "18:59",
+      "s2_open": "20:02",
+      "s2_close": "07:16",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-03-09",
+      "s1_open": "08:34",
+      "s1_close": "23:59",
+      "s2_open": null,
+      "s2_close": null,
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": true
+    },
+    {
+      "date": "2026-03-10",
+      "s1_open": null,
+      "s1_close": null,
+      "s2_open": null,
+      "s2_close": null,
+      "is_allday": true,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-03-11",
+      "s1_open": null,
+      "s1_close": null,
+      "s2_open": null,
+      "s2_close": null,
+      "is_allday": true,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-03-12",
+      "s1_open": null,
+      "s1_close": null,
+      "s2_open": null,
+      "s2_close": null,
+      "is_allday": true,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-03-13",
+      "s1_open": null,
+      "s1_close": null,
+      "s2_open": null,
+      "s2_close": null,
+      "is_allday": true,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-03-14",
+      "s1_open": null,
+      "s1_close": null,
+      "s2_open": null,
+      "s2_close": null,
+      "is_allday": true,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-03-15",
+      "s1_open": null,
+      "s1_close": null,
+      "s2_open": null,
+      "s2_close": null,
+      "is_allday": true,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-03-16",
+      "s1_open": null,
+      "s1_close": null,
+      "s2_open": null,
+      "s2_close": null,
+      "is_allday": true,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-03-17",
+      "s1_open": "00:00",
+      "s1_close": "15:09",
+      "s2_open": "17:01",
+      "s2_close": "03:48",
+      "is_allday": false,
+      "s1_from_prev": true,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-03-18",
+      "s1_open": "04:51",
+      "s1_close": "15:22",
+      "s2_open": "17:56",
+      "s2_close": "03:47",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-03-19",
+      "s1_open": "06:05",
+      "s1_close": "15:48",
+      "s2_open": "18:38",
+      "s2_close": "04:08",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-03-20",
+      "s1_open": "06:56",
+      "s1_close": "16:20",
+      "s2_open": "19:13",
+      "s2_close": "04:37",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-03-21",
+      "s1_open": "07:40",
+      "s1_close": "16:58",
+      "s2_open": "19:41",
+      "s2_close": "05:12",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-03-22",
+      "s1_open": "08:18",
+      "s1_close": "17:43",
+      "s2_open": "20:04",
+      "s2_close": "05:54",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-03-23",
+      "s1_open": "08:52",
+      "s1_close": "18:42",
+      "s2_open": "20:13",
+      "s2_close": "06:48",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-03-24",
+      "s1_open": "09:19",
+      "s1_close": "23:59",
+      "s2_open": "00:00",
+      "s2_close": "08:18",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-03-25",
+      "s1_open": "09:23",
+      "s1_close": "23:59",
+      "s2_open": null,
+      "s2_close": null,
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": true
+    },
+    {
+      "date": "2026-03-26",
+      "s1_open": null,
+      "s1_close": null,
+      "s2_open": null,
+      "s2_close": null,
+      "is_allday": true,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-03-27",
+      "s1_open": null,
+      "s1_close": null,
+      "s2_open": null,
+      "s2_close": null,
+      "is_allday": true,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-03-28",
+      "s1_open": null,
+      "s1_close": null,
+      "s2_open": null,
+      "s2_close": null,
+      "is_allday": true,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-03-29",
+      "s1_open": null,
+      "s1_close": null,
+      "s2_open": null,
+      "s2_close": null,
+      "is_allday": true,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-03-30",
+      "s1_open": "00:00",
+      "s1_close": "14:38",
+      "s2_open": "16:20",
+      "s2_close": "03:31",
+      "is_allday": false,
+      "s1_from_prev": true,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-03-31",
+      "s1_open": "03:57",
+      "s1_close": "14:56",
+      "s2_open": "17:19",
+      "s2_close": "03:17",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-04-01",
+      "s1_open": "05:28",
+      "s1_close": "15:25",
+      "s2_open": "17:57",
+      "s2_close": "03:37",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-04-02",
+      "s1_open": "06:18",
+      "s1_close": "15:57",
+      "s2_open": "18:26",
+      "s2_close": "04:04",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-04-03",
+      "s1_open": "06:56",
+      "s1_close": "16:31",
+      "s2_open": "18:49",
+      "s2_close": "04:34",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-04-04",
+      "s1_open": "07:26",
+      "s1_close": "17:08",
+      "s2_open": "19:06",
+      "s2_close": "05:07",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-04-05",
+      "s1_open": "07:51",
+      "s1_close": "17:52",
+      "s2_open": "19:14",
+      "s2_close": "05:43",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-04-06",
+      "s1_open": "08:10",
+      "s1_close": "23:59",
+      "s2_open": "00:00",
+      "s2_close": "06:27",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-04-07",
+      "s1_open": "08:20",
+      "s1_close": "23:59",
+      "s2_open": null,
+      "s2_close": null,
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": true
+    },
+    {
+      "date": "2026-04-08",
+      "s1_open": null,
+      "s1_close": null,
+      "s2_open": null,
+      "s2_close": null,
+      "is_allday": true,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-04-09",
+      "s1_open": null,
+      "s1_close": null,
+      "s2_open": null,
+      "s2_close": null,
+      "is_allday": true,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-04-10",
+      "s1_open": null,
+      "s1_close": null,
+      "s2_open": null,
+      "s2_close": null,
+      "is_allday": true,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-04-11",
+      "s1_open": null,
+      "s1_close": null,
+      "s2_open": null,
+      "s2_close": null,
+      "is_allday": true,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-04-12",
+      "s1_open": null,
+      "s1_close": null,
+      "s2_open": null,
+      "s2_close": null,
+      "is_allday": true,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-04-13",
+      "s1_open": null,
+      "s1_close": null,
+      "s2_open": null,
+      "s2_close": null,
+      "is_allday": true,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-04-14",
+      "s1_open": null,
+      "s1_close": null,
+      "s2_open": null,
+      "s2_close": null,
+      "is_allday": true,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-04-15",
+      "s1_open": "00:00",
+      "s1_close": "14:44",
+      "s2_open": "16:03",
+      "s2_close": "02:47",
+      "is_allday": false,
+      "s1_from_prev": true,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-04-16",
+      "s1_open": "04:47",
+      "s1_close": "14:55",
+      "s2_open": "17:09",
+      "s2_close": "03:00",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-04-17",
+      "s1_open": "05:53",
+      "s1_close": "15:25",
+      "s2_open": "17:55",
+      "s2_close": "03:28",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-04-18",
+      "s1_open": "06:45",
+      "s1_close": "16:03",
+      "s2_open": "18:33",
+      "s2_close": "04:03",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-04-19",
+      "s1_open": "07:31",
+      "s1_close": "16:48",
+      "s2_open": "19:04",
+      "s2_close": "04:44",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-04-20",
+      "s1_open": "08:13",
+      "s1_close": "17:43",
+      "s2_open": "19:27",
+      "s2_close": "05:32",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-04-21",
+      "s1_open": "08:50",
+      "s1_close": "23:59",
+      "s2_open": "00:00",
+      "s2_close": "06:31",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-04-22",
+      "s1_open": "09:21",
+      "s1_close": "23:59",
+      "s2_open": "00:00",
+      "s2_close": "07:55",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-04-23",
+      "s1_open": "09:39",
+      "s1_close": "23:59",
+      "s2_open": null,
+      "s2_close": null,
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": true
+    },
+    {
+      "date": "2026-04-24",
+      "s1_open": null,
+      "s1_close": null,
+      "s2_open": null,
+      "s2_close": null,
+      "is_allday": true,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-04-25",
+      "s1_open": null,
+      "s1_close": null,
+      "s2_open": null,
+      "s2_close": null,
+      "is_allday": true,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-04-26",
+      "s1_open": null,
+      "s1_close": null,
+      "s2_open": null,
+      "s2_close": null,
+      "is_allday": true,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-04-27",
+      "s1_open": null,
+      "s1_close": null,
+      "s2_open": null,
+      "s2_close": null,
+      "is_allday": true,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-04-28",
+      "s1_open": "00:00",
+      "s1_close": "23:59",
+      "s2_open": "00:00",
+      "s2_close": "02:42",
+      "is_allday": false,
+      "s1_from_prev": true,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-04-29",
+      "s1_open": "03:47",
+      "s1_close": "14:57",
+      "s2_open": "16:04",
+      "s2_close": "02:45",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-04-30",
+      "s1_open": "05:03",
+      "s1_close": "15:21",
+      "s2_open": "16:49",
+      "s2_close": "03:08",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-05-01",
+      "s1_open": "05:51",
+      "s1_close": "15:52",
+      "s2_open": "17:22",
+      "s2_close": "03:36",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-05-02",
+      "s1_open": "06:28",
+      "s1_close": "16:29",
+      "s2_open": "17:47",
+      "s2_close": "04:07",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-05-03",
+      "s1_open": "07:00",
+      "s1_close": "17:13",
+      "s2_open": "18:03",
+      "s2_close": "04:39",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-05-04",
+      "s1_open": "07:26",
+      "s1_close": "23:59",
+      "s2_open": "00:00",
+      "s2_close": "05:15",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-05-05",
+      "s1_open": "07:49",
+      "s1_close": "23:59",
+      "s2_open": "00:00",
+      "s2_close": "05:55",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-05-06",
+      "s1_open": "08:08",
+      "s1_close": "23:59",
+      "s2_open": "00:00",
+      "s2_close": "06:46",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-05-07",
+      "s1_open": "08:19",
+      "s1_close": "23:59",
+      "s2_open": null,
+      "s2_close": null,
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": true
+    },
+    {
+      "date": "2026-05-08",
+      "s1_open": null,
+      "s1_close": null,
+      "s2_open": null,
+      "s2_close": null,
+      "is_allday": true,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-05-09",
+      "s1_open": null,
+      "s1_close": null,
+      "s2_open": null,
+      "s2_close": null,
+      "is_allday": true,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-05-10",
+      "s1_open": null,
+      "s1_close": null,
+      "s2_open": null,
+      "s2_close": null,
+      "is_allday": true,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-05-11",
+      "s1_open": null,
+      "s1_close": null,
+      "s2_open": null,
+      "s2_close": null,
+      "is_allday": true,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-05-12",
+      "s1_open": null,
+      "s1_close": null,
+      "s2_open": null,
+      "s2_close": null,
+      "is_allday": true,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-05-13",
+      "s1_open": null,
+      "s1_close": null,
+      "s2_open": null,
+      "s2_close": null,
+      "is_allday": true,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-05-14",
+      "s1_open": "00:00",
+      "s1_close": "23:59",
+      "s2_open": "00:00",
+      "s2_close": "01:57",
+      "is_allday": false,
+      "s1_from_prev": true,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-05-15",
+      "s1_open": "04:25",
+      "s1_close": "14:38",
+      "s2_open": "16:10",
+      "s2_close": "02:21",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-05-16",
+      "s1_open": "05:34",
+      "s1_close": "15:12",
+      "s2_open": "17:06",
+      "s2_close": "02:57",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-05-17",
+      "s1_open": "06:30",
+      "s1_close": "15:56",
+      "s2_open": "17:51",
+      "s2_close": "03:39",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-05-18",
+      "s1_open": "07:22",
+      "s1_close": "16:48",
+      "s2_open": "18:30",
+      "s2_close": "04:26",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-05-19",
+      "s1_open": "08:09",
+      "s1_close": "17:49",
+      "s2_open": "19:00",
+      "s2_close": "05:18",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-05-20",
+      "s1_open": "08:52",
+      "s1_close": "23:59",
+      "s2_open": "00:00",
+      "s2_close": "06:16",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-05-21",
+      "s1_open": "09:31",
+      "s1_close": "23:59",
+      "s2_open": "00:00",
+      "s2_close": "07:25",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-05-22",
+      "s1_open": "10:02",
+      "s1_close": "23:59",
+      "s2_open": "00:00",
+      "s2_close": "08:57",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-05-23",
+      "s1_open": "10:18",
+      "s1_close": "23:59",
+      "s2_open": null,
+      "s2_close": null,
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": true
+    },
+    {
+      "date": "2026-05-24",
+      "s1_open": null,
+      "s1_close": null,
+      "s2_open": null,
+      "s2_close": null,
+      "is_allday": true,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-05-25",
+      "s1_open": null,
+      "s1_close": null,
+      "s2_open": null,
+      "s2_close": null,
+      "is_allday": true,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-05-26",
+      "s1_open": null,
+      "s1_close": null,
+      "s2_open": null,
+      "s2_close": null,
+      "is_allday": true,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-05-27",
+      "s1_open": null,
+      "s1_close": null,
+      "s2_open": null,
+      "s2_close": null,
+      "is_allday": true,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-05-28",
+      "s1_open": "00:00",
+      "s1_close": "23:59",
+      "s2_open": "00:00",
+      "s2_close": "02:24",
+      "is_allday": false,
+      "s1_from_prev": true,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-05-29",
+      "s1_open": "04:20",
+      "s1_close": "23:59",
+      "s2_open": "00:00",
+      "s2_close": "02:47",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-05-30",
+      "s1_open": "05:16",
+      "s1_close": "23:59",
+      "s2_open": "00:00",
+      "s2_close": "03:16",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-05-31",
+      "s1_open": "05:59",
+      "s1_close": "23:59",
+      "s2_open": "00:00",
+      "s2_close": "03:47",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-06-01",
+      "s1_open": "06:36",
+      "s1_close": "23:59",
+      "s2_open": "00:00",
+      "s2_close": "04:19",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-06-02",
+      "s1_open": "07:09",
+      "s1_close": "23:59",
+      "s2_open": "00:00",
+      "s2_close": "04:52",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-06-03",
+      "s1_open": "07:40",
+      "s1_close": "23:59",
+      "s2_open": "00:00",
+      "s2_close": "05:27",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-06-04",
+      "s1_open": "08:09",
+      "s1_close": "23:59",
+      "s2_open": "00:00",
+      "s2_close": "06:06",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-06-05",
+      "s1_open": "08:35",
+      "s1_close": "23:59",
+      "s2_open": "00:00",
+      "s2_close": "06:51",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-06-06",
+      "s1_open": "09:00",
+      "s1_close": "23:59",
+      "s2_open": "00:00",
+      "s2_close": "07:51",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-06-07",
+      "s1_open": "09:18",
+      "s1_close": "23:59",
+      "s2_open": null,
+      "s2_close": null,
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": true
+    },
+    {
+      "date": "2026-06-08",
+      "s1_open": null,
+      "s1_close": null,
+      "s2_open": null,
+      "s2_close": null,
+      "is_allday": true,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-06-09",
+      "s1_open": null,
+      "s1_close": null,
+      "s2_open": null,
+      "s2_close": null,
+      "is_allday": true,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-06-10",
+      "s1_open": null,
+      "s1_close": null,
+      "s2_open": null,
+      "s2_close": null,
+      "is_allday": true,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-06-11",
+      "s1_open": "00:00",
+      "s1_close": "23:59",
+      "s2_open": "00:00",
+      "s2_close": "01:11",
+      "is_allday": false,
+      "s1_from_prev": true,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-06-12",
+      "s1_open": "02:06",
+      "s1_close": "23:59",
+      "s2_open": "00:00",
+      "s2_close": "01:20",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-06-13",
+      "s1_open": "03:58",
+      "s1_close": "23:59",
+      "s2_open": "00:00",
+      "s2_close": "01:56",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-06-14",
+      "s1_open": "05:14",
+      "s1_close": "15:23",
+      "s2_open": "16:10",
+      "s2_close": "02:39",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-06-15",
+      "s1_open": "06:19",
+      "s1_close": "16:00",
+      "s2_open": "17:18",
+      "s2_close": "03:26",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-06-16",
+      "s1_open": "07:17",
+      "s1_close": "16:45",
+      "s2_open": "18:15",
+      "s2_close": "04:15",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-06-17",
+      "s1_open": "08:10",
+      "s1_close": "17:32",
+      "s2_open": "19:06",
+      "s2_close": "05:05",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-06-18",
+      "s1_open": "08:56",
+      "s1_close": "18:22",
+      "s2_open": "19:51",
+      "s2_close": "05:55",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-06-19",
+      "s1_open": "09:35",
+      "s1_close": "19:17",
+      "s2_open": "20:28",
+      "s2_close": "06:49",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-06-20",
+      "s1_open": "10:06",
+      "s1_close": "23:59",
+      "s2_open": "00:00",
+      "s2_close": "07:50",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-06-21",
+      "s1_open": "10:28",
+      "s1_close": "23:59",
+      "s2_open": "00:00",
+      "s2_close": "09:16",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-06-22",
+      "s1_open": "10:30",
+      "s1_close": "23:59",
+      "s2_open": null,
+      "s2_close": null,
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": true
+    },
+    {
+      "date": "2026-06-23",
+      "s1_open": null,
+      "s1_close": null,
+      "s2_open": null,
+      "s2_close": null,
+      "is_allday": true,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-06-24",
+      "s1_open": null,
+      "s1_close": null,
+      "s2_open": null,
+      "s2_close": null,
+      "is_allday": true,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-06-25",
+      "s1_open": null,
+      "s1_close": null,
+      "s2_open": null,
+      "s2_close": null,
+      "is_allday": true,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-06-26",
+      "s1_open": null,
+      "s1_close": null,
+      "s2_open": null,
+      "s2_close": null,
+      "is_allday": true,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-06-27",
+      "s1_open": "00:00",
+      "s1_close": "23:59",
+      "s2_open": "00:00",
+      "s2_close": "02:42",
+      "is_allday": false,
+      "s1_from_prev": true,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-06-28",
+      "s1_open": "04:36",
+      "s1_close": "23:59",
+      "s2_open": "00:00",
+      "s2_close": "03:04",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-06-29",
+      "s1_open": "05:35",
+      "s1_close": "23:59",
+      "s2_open": "00:00",
+      "s2_close": "03:31",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-06-30",
+      "s1_open": "06:22",
+      "s1_close": "23:59",
+      "s2_open": "00:00",
+      "s2_close": "03:59",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-07-01",
+      "s1_open": "07:02",
+      "s1_close": "23:59",
+      "s2_open": "00:00",
+      "s2_close": "04:29",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-07-02",
+      "s1_open": "07:39",
+      "s1_close": "17:57",
+      "s2_open": "18:24",
+      "s2_close": "05:00",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-07-03",
+      "s1_open": "08:12",
+      "s1_close": "18:21",
+      "s2_open": "19:08",
+      "s2_close": "05:32",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-07-04",
+      "s1_open": "08:42",
+      "s1_close": "18:54",
+      "s2_open": "19:43",
+      "s2_close": "06:08",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-07-05",
+      "s1_open": "09:10",
+      "s1_close": "19:38",
+      "s2_open": "20:13",
+      "s2_close": "06:51",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-07-06",
+      "s1_open": "09:37",
+      "s1_close": "23:59",
+      "s2_open": "00:00",
+      "s2_close": "07:46",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-07-07",
+      "s1_open": "09:59",
+      "s1_close": "23:59",
+      "s2_open": "00:00",
+      "s2_close": "09:12",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-07-08",
+      "s1_open": "10:07",
+      "s1_close": "23:59",
+      "s2_open": null,
+      "s2_close": null,
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": true
+    },
+    {
+      "date": "2026-07-09",
+      "s1_open": null,
+      "s1_close": null,
+      "s2_open": null,
+      "s2_close": null,
+      "is_allday": true,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-07-10",
+      "s1_open": "00:00",
+      "s1_close": "23:59",
+      "s2_open": "00:00",
+      "s2_close": "00:49",
+      "is_allday": false,
+      "s1_from_prev": true,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-07-11",
+      "s1_open": "01:19",
+      "s1_close": "23:59",
+      "s2_open": "00:00",
+      "s2_close": "01:07",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-07-12",
+      "s1_open": "03:31",
+      "s1_close": "23:59",
+      "s2_open": "00:00",
+      "s2_close": "01:48",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-07-13",
+      "s1_open": "05:03",
+      "s1_close": "23:59",
+      "s2_open": "00:00",
+      "s2_close": "02:32",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-07-14",
+      "s1_open": "06:16",
+      "s1_close": "15:53",
+      "s2_open": "17:13",
+      "s2_close": "03:17",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-07-15",
+      "s1_open": "07:16",
+      "s1_close": "16:22",
+      "s2_open": "18:25",
+      "s2_close": "04:02",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-07-16",
+      "s1_open": "08:05",
+      "s1_close": "16:58",
+      "s2_open": "19:22",
+      "s2_close": "04:46",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-07-17",
+      "s1_open": "08:46",
+      "s1_close": "17:37",
+      "s2_open": "20:10",
+      "s2_close": "05:29",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-07-18",
+      "s1_open": "09:19",
+      "s1_close": "19:19",
+      "s2_open": "20:51",
+      "s2_close": "06:14",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-07-19",
+      "s1_open": "09:44",
+      "s1_close": "19:05",
+      "s2_open": "21:25",
+      "s2_close": "07:03",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-07-20",
+      "s1_open": "10:01",
+      "s1_close": "20:03",
+      "s2_open": "21:49",
+      "s2_close": "08:07",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-07-21",
+      "s1_open": "10:05",
+      "s1_close": "23:59",
+      "s2_open": null,
+      "s2_close": null,
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": true
+    },
+    {
+      "date": "2026-07-22",
+      "s1_open": null,
+      "s1_close": null,
+      "s2_open": null,
+      "s2_close": null,
+      "is_allday": true,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-07-23",
+      "s1_open": null,
+      "s1_close": null,
+      "s2_open": null,
+      "s2_close": null,
+      "is_allday": true,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-07-24",
+      "s1_open": null,
+      "s1_close": null,
+      "s2_open": null,
+      "s2_close": null,
+      "is_allday": true,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-07-25",
+      "s1_open": null,
+      "s1_close": null,
+      "s2_open": null,
+      "s2_close": null,
+      "is_allday": true,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-07-26",
+      "s1_open": "00:00",
+      "s1_close": "23:59",
+      "s2_open": "00:00",
+      "s2_close": "03:04",
+      "is_allday": false,
+      "s1_from_prev": true,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-07-27",
+      "s1_open": "03:43",
+      "s1_close": "23:59",
+      "s2_open": "00:00",
+      "s2_close": "02:55",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-07-28",
+      "s1_open": "05:16",
+      "s1_close": "23:59",
+      "s2_open": "00:00",
+      "s2_close": "03:12",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-07-29",
+      "s1_open": "06:10",
+      "s1_close": "23:59",
+      "s2_open": "00:00",
+      "s2_close": "03:36",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-07-30",
+      "s1_open": "06:53",
+      "s1_close": "16:34",
+      "s2_open": "18:08",
+      "s2_close": "04:03",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-07-31",
+      "s1_open": "07:30",
+      "s1_close": "16:53",
+      "s2_open": "18:56",
+      "s2_close": "04:32",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-08-01",
+      "s1_open": "08:02",
+      "s1_close": "17:18",
+      "s2_open": "19:37",
+      "s2_close": "05:03",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-08-02",
+      "s1_open": "08:31",
+      "s1_close": "17:48",
+      "s2_open": "20:15",
+      "s2_close": "05:37",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-08-03",
+      "s1_open": "08:57",
+      "s1_close": "18:22",
+      "s2_open": "20:50",
+      "s2_close": "06:16",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-08-04",
+      "s1_open": "09:21",
+      "s1_close": "19:04",
+      "s2_open": "21:24",
+      "s2_close": "07:06",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-08-05",
+      "s1_open": "09:40",
+      "s1_close": "20:02",
+      "s2_open": "21:56",
+      "s2_close": "08:26",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-08-06",
+      "s1_open": "09:43",
+      "s1_close": "21:41",
+      "s2_open": "22:08",
+      "s2_close": "23:59",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": true
+    },
+    {
+      "date": "2026-08-07",
+      "s1_open": null,
+      "s1_close": null,
+      "s2_open": null,
+      "s2_close": null,
+      "is_allday": true,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-08-08",
+      "s1_open": null,
+      "s1_close": null,
+      "s2_open": null,
+      "s2_close": null,
+      "is_allday": true,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-08-09",
+      "s1_open": "00:00",
+      "s1_close": "23:59",
+      "s2_open": "00:00",
+      "s2_close": "01:20",
+      "is_allday": false,
+      "s1_from_prev": true,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-08-10",
+      "s1_open": "03:11",
+      "s1_close": "23:59",
+      "s2_open": "00:00",
+      "s2_close": "01:49",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-08-11",
+      "s1_open": "05:00",
+      "s1_close": "23:59",
+      "s2_open": "00:00",
+      "s2_close": "02:27",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-08-12",
+      "s1_open": "06:11",
+      "s1_close": "15:27",
+      "s2_open": "17:29",
+      "s2_close": "03:06",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-08-13",
+      "s1_open": "07:03",
+      "s1_close": "15:52",
+      "s2_open": "18:35",
+      "s2_close": "03:46",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-08-14",
+      "s1_open": "07:45",
+      "s1_close": "16:23",
+      "s2_open": "19:26",
+      "s2_close": "04:25",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-08-15",
+      "s1_open": "08:18",
+      "s1_close": "16:58",
+      "s2_open": "20:09",
+      "s2_close": "05:03",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-08-16",
+      "s1_open": "08:44",
+      "s1_close": "17:35",
+      "s2_open": "20:44",
+      "s2_close": "05:43",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-08-17",
+      "s1_open": "09:04",
+      "s1_close": "18:15",
+      "s2_open": "21:13",
+      "s2_close": "06:27",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-08-18",
+      "s1_open": "09:17",
+      "s1_close": "19:04",
+      "s2_open": "21:34",
+      "s2_close": "07:27",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-08-19",
+      "s1_open": "09:15",
+      "s1_close": "20:17",
+      "s2_open": "21:34",
+      "s2_close": "23:59",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": true
+    },
+    {
+      "date": "2026-08-20",
+      "s1_open": null,
+      "s1_close": null,
+      "s2_open": null,
+      "s2_close": null,
+      "is_allday": true,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-08-21",
+      "s1_open": null,
+      "s1_close": null,
+      "s2_open": null,
+      "s2_close": null,
+      "is_allday": true,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-08-22",
+      "s1_open": null,
+      "s1_close": null,
+      "s2_open": null,
+      "s2_close": null,
+      "is_allday": true,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-08-23",
+      "s1_open": null,
+      "s1_close": null,
+      "s2_open": null,
+      "s2_close": null,
+      "is_allday": true,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-08-24",
+      "s1_open": null,
+      "s1_close": null,
+      "s2_open": null,
+      "s2_close": null,
+      "is_allday": true,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-08-25",
+      "s1_open": "00:00",
+      "s1_close": "23:59",
+      "s2_open": "00:00",
+      "s2_close": "02:44",
+      "is_allday": false,
+      "s1_from_prev": true,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-08-26",
+      "s1_open": "04:46",
+      "s1_close": "23:59",
+      "s2_open": "00:00",
+      "s2_close": "02:51",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-08-27",
+      "s1_open": "05:45",
+      "s1_close": "15:41",
+      "s2_open": "17:13",
+      "s2_close": "03:12",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-08-28",
+      "s1_open": "06:28",
+      "s1_close": "15:49",
+      "s2_open": "18:12",
+      "s2_close": "03:38",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-08-29",
+      "s1_open": "07:04",
+      "s1_close": "16:09",
+      "s2_open": "18:58",
+      "s2_close": "04:07",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-08-30",
+      "s1_open": "07:35",
+      "s1_close": "16:36",
+      "s2_open": "19:39",
+      "s2_close": "04:39",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-08-31",
+      "s1_open": "08:03",
+      "s1_close": "17:06",
+      "s2_open": "20:16",
+      "s2_close": "05:15",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-09-01",
+      "s1_open": "08:28",
+      "s1_close": "17:41",
+      "s2_open": "20:50",
+      "s2_close": "05:58",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-09-02",
+      "s1_open": "08:48",
+      "s1_close": "18:24",
+      "s2_open": "21:21",
+      "s2_close": "06:54",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-09-03",
+      "s1_open": "09:00",
+      "s1_close": "19:23",
+      "s2_open": "21:48",
+      "s2_close": "23:59",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": true
+    },
+    {
+      "date": "2026-09-04",
+      "s1_open": "00:00",
+      "s1_close": "21:11",
+      "s2_open": "21:50",
+      "s2_close": "23:59",
+      "is_allday": false,
+      "s1_from_prev": true,
+      "s2_to_next": true
+    },
+    {
+      "date": "2026-09-05",
+      "s1_open": null,
+      "s1_close": null,
+      "s2_open": null,
+      "s2_close": null,
+      "is_allday": true,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-09-06",
+      "s1_open": null,
+      "s1_close": null,
+      "s2_open": null,
+      "s2_close": null,
+      "is_allday": true,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-09-07",
+      "s1_open": "00:00",
+      "s1_close": "23:59",
+      "s2_open": "00:00",
+      "s2_close": "01:38",
+      "is_allday": false,
+      "s1_from_prev": true,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-09-08",
+      "s1_open": "02:56",
+      "s1_close": "23:59",
+      "s2_open": "00:00",
+      "s2_close": "01:48",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-09-09",
+      "s1_open": "04:47",
+      "s1_close": "14:56",
+      "s2_open": "16:06",
+      "s2_close": "02:18",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-09-10",
+      "s1_open": "05:48",
+      "s1_close": "14:57",
+      "s2_open": "17:35",
+      "s2_close": "02:53",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-09-11",
+      "s1_open": "06:33",
+      "s1_close": "15:21",
+      "s2_open": "18:31",
+      "s2_close": "03:29",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-09-12",
+      "s1_open": "07:07",
+      "s1_close": "15:51",
+      "s2_open": "19:15",
+      "s2_close": "04:06",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-09-13",
+      "s1_open": "07:35",
+      "s1_close": "16:24",
+      "s2_open": "19:52",
+      "s2_close": "04:43",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-09-14",
+      "s1_open": "07:57",
+      "s1_close": "16:59",
+      "s2_open": "20:22",
+      "s2_close": "05:22",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-09-15",
+      "s1_open": "08:13",
+      "s1_close": "17:37",
+      "s2_open": "20:47",
+      "s2_close": "06:09",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-09-16",
+      "s1_open": "08:21",
+      "s1_close": "18:22",
+      "s2_open": "21:03",
+      "s2_close": "07:29",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-09-17",
+      "s1_open": "07:56",
+      "s1_close": "19:27",
+      "s2_open": "21:02",
+      "s2_close": "23:59",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": true
+    },
+    {
+      "date": "2026-09-18",
+      "s1_open": null,
+      "s1_close": null,
+      "s2_open": null,
+      "s2_close": null,
+      "is_allday": true,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-09-19",
+      "s1_open": null,
+      "s1_close": null,
+      "s2_open": null,
+      "s2_close": null,
+      "is_allday": true,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-09-20",
+      "s1_open": null,
+      "s1_close": null,
+      "s2_open": null,
+      "s2_close": null,
+      "is_allday": true,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-09-21",
+      "s1_open": null,
+      "s1_close": null,
+      "s2_open": null,
+      "s2_close": null,
+      "is_allday": true,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-09-22",
+      "s1_open": null,
+      "s1_close": null,
+      "s2_open": null,
+      "s2_close": null,
+      "is_allday": true,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-09-23",
+      "s1_open": "00:00",
+      "s1_close": "23:59",
+      "s2_open": "00:00",
+      "s2_close": "02:51",
+      "is_allday": false,
+      "s1_from_prev": true,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-09-24",
+      "s1_open": "03:31",
+      "s1_close": "23:59",
+      "s2_open": "00:00",
+      "s2_close": "02:33",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-09-25",
+      "s1_open": "04:56",
+      "s1_close": "14:59",
+      "s2_open": "17:02",
+      "s2_close": "02:50",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-09-26",
+      "s1_open": "05:44",
+      "s1_close": "15:09",
+      "s2_open": "18:00",
+      "s2_close": "03:16",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-09-27",
+      "s1_open": "06:22",
+      "s1_close": "15:31",
+      "s2_open": "18:47",
+      "s2_close": "03:48",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-09-28",
+      "s1_open": "06:55",
+      "s1_close": "16:00",
+      "s2_open": "19:28",
+      "s2_close": "04:25",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-09-29",
+      "s1_open": "07:24",
+      "s1_close": "16:34",
+      "s2_open": "20:06",
+      "s2_close": "05:07",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-09-30",
+      "s1_open": "07:48",
+      "s1_close": "17:14",
+      "s2_open": "20:40",
+      "s2_close": "05:59",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-10-01",
+      "s1_open": "08:05",
+      "s1_close": "18:02",
+      "s2_open": "21:11",
+      "s2_close": "23:59",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": true
+    },
+    {
+      "date": "2026-10-02",
+      "s1_open": "00:00",
+      "s1_close": "19:09",
+      "s2_open": "21:35",
+      "s2_close": "23:59",
+      "is_allday": false,
+      "s1_from_prev": true,
+      "s2_to_next": true
+    },
+    {
+      "date": "2026-10-03",
+      "s1_open": null,
+      "s1_close": null,
+      "s2_open": null,
+      "s2_close": null,
+      "is_allday": true,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-10-04",
+      "s1_open": null,
+      "s1_close": null,
+      "s2_open": null,
+      "s2_close": null,
+      "is_allday": true,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-10-05",
+      "s1_open": null,
+      "s1_close": null,
+      "s2_open": null,
+      "s2_close": null,
+      "is_allday": true,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-10-06",
+      "s1_open": null,
+      "s1_close": null,
+      "s2_open": null,
+      "s2_close": null,
+      "is_allday": true,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-10-07",
+      "s1_open": "00:00",
+      "s1_close": "23:59",
+      "s2_open": "00:00",
+      "s2_close": "01:45",
+      "is_allday": false,
+      "s1_from_prev": true,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-10-08",
+      "s1_open": "04:05",
+      "s1_close": "14:22",
+      "s2_open": "16:08",
+      "s2_close": "02:11",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-10-09",
+      "s1_open": "05:03",
+      "s1_close": "14:31",
+      "s2_open": "17:21",
+      "s2_close": "02:44",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-10-10",
+      "s1_open": "05:43",
+      "s1_close": "14:56",
+      "s2_open": "18:12",
+      "s2_close": "03:19",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-10-11",
+      "s1_open": "06:15",
+      "s1_close": "15:26",
+      "s2_open": "18:52",
+      "s2_close": "03:56",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-10-12",
+      "s1_open": "06:40",
+      "s1_close": "15:59",
+      "s2_open": "19:25",
+      "s2_close": "04:35",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-10-13",
+      "s1_open": "07:00",
+      "s1_close": "16:34",
+      "s2_open": "19:52",
+      "s2_close": "05:19",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-10-14",
+      "s1_open": "07:14",
+      "s1_close": "17:12",
+      "s2_open": "20:14",
+      "s2_close": "06:22",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-10-15",
+      "s1_open": "07:09",
+      "s1_close": "17:55",
+      "s2_open": "20:28",
+      "s2_close": "23:59",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": true
+    },
+    {
+      "date": "2026-10-16",
+      "s1_open": "00:00",
+      "s1_close": "18:56",
+      "s2_open": "20:28",
+      "s2_close": "23:59",
+      "is_allday": false,
+      "s1_from_prev": true,
+      "s2_to_next": true
+    },
+    {
+      "date": "2026-10-17",
+      "s1_open": null,
+      "s1_close": null,
+      "s2_open": null,
+      "s2_close": null,
+      "is_allday": true,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-10-18",
+      "s1_open": null,
+      "s1_close": null,
+      "s2_open": null,
+      "s2_close": null,
+      "is_allday": true,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-10-19",
+      "s1_open": null,
+      "s1_close": null,
+      "s2_open": null,
+      "s2_close": null,
+      "is_allday": true,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-10-20",
+      "s1_open": null,
+      "s1_close": null,
+      "s2_open": null,
+      "s2_close": null,
+      "is_allday": true,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-10-21",
+      "s1_open": null,
+      "s1_close": null,
+      "s2_open": null,
+      "s2_close": null,
+      "is_allday": true,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-10-22",
+      "s1_open": null,
+      "s1_close": null,
+      "s2_open": null,
+      "s2_close": null,
+      "is_allday": true,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-10-23",
+      "s1_open": "00:00",
+      "s1_close": "23:59",
+      "s2_open": "00:00",
+      "s2_close": "02:33",
+      "is_allday": false,
+      "s1_from_prev": true,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-10-24",
+      "s1_open": "03:31",
+      "s1_close": "14:23",
+      "s2_open": "16:33",
+      "s2_close": "02:37",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-10-25",
+      "s1_open": "04:42",
+      "s1_close": "14:35",
+      "s2_open": "17:36",
+      "s2_close": "03:03",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-10-26",
+      "s1_open": "05:28",
+      "s1_close": "15:01",
+      "s2_open": "18:26",
+      "s2_close": "03:40",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-10-27",
+      "s1_open": "06:07",
+      "s1_close": "15:35",
+      "s2_open": "19:11",
+      "s2_close": "04:23",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-10-28",
+      "s1_open": "06:39",
+      "s1_close": "16:14",
+      "s2_open": "19:52",
+      "s2_close": "05:15",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-10-29",
+      "s1_open": "07:05",
+      "s1_close": "17:01",
+      "s2_open": "20:30",
+      "s2_close": "06:31",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-10-30",
+      "s1_open": "07:10",
+      "s1_close": "17:56",
+      "s2_open": "21:04",
+      "s2_close": "23:59",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": true
+    },
+    {
+      "date": "2026-10-31",
+      "s1_open": "00:00",
+      "s1_close": "19:07",
+      "s2_open": "21:31",
+      "s2_close": "23:59",
+      "is_allday": false,
+      "s1_from_prev": true,
+      "s2_to_next": true
+    },
+    {
+      "date": "2026-11-01",
+      "s1_open": null,
+      "s1_close": null,
+      "s2_open": null,
+      "s2_close": null,
+      "is_allday": true,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-11-02",
+      "s1_open": null,
+      "s1_close": null,
+      "s2_open": null,
+      "s2_close": null,
+      "is_allday": true,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-11-03",
+      "s1_open": null,
+      "s1_close": null,
+      "s2_open": null,
+      "s2_close": null,
+      "is_allday": true,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-11-04",
+      "s1_open": null,
+      "s1_close": null,
+      "s2_open": null,
+      "s2_close": null,
+      "is_allday": true,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-11-05",
+      "s1_open": null,
+      "s1_close": null,
+      "s2_open": null,
+      "s2_close": null,
+      "is_allday": true,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-11-06",
+      "s1_open": "00:00",
+      "s1_close": "14:05",
+      "s2_open": "15:32",
+      "s2_close": "02:26",
+      "is_allday": false,
+      "s1_from_prev": true,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-11-07",
+      "s1_open": "03:41",
+      "s1_close": "14:14",
+      "s2_open": "16:48",
+      "s2_close": "02:54",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-11-08",
+      "s1_open": "04:30",
+      "s1_close": "14:40",
+      "s2_open": "17:39",
+      "s2_close": "03:29",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-11-09",
+      "s1_open": "05:05",
+      "s1_close": "15:11",
+      "s2_open": "18:19",
+      "s2_close": "04:09",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-11-10",
+      "s1_open": "05:32",
+      "s1_close": "15:45",
+      "s2_open": "18:51",
+      "s2_close": "04:56",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-11-11",
+      "s1_open": "05:49",
+      "s1_close": "16:22",
+      "s2_open": "19:18",
+      "s2_close": "23:59",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": true
+    },
+    {
+      "date": "2026-11-12",
+      "s1_open": "00:00",
+      "s1_close": "17:00",
+      "s2_open": "19:41",
+      "s2_close": "23:59",
+      "is_allday": false,
+      "s1_from_prev": true,
+      "s2_to_next": true
+    },
+    {
+      "date": "2026-11-13",
+      "s1_open": "00:00",
+      "s1_close": "17:43",
+      "s2_open": "19:59",
+      "s2_close": "23:59",
+      "is_allday": false,
+      "s1_from_prev": true,
+      "s2_to_next": true
+    },
+    {
+      "date": "2026-11-14",
+      "s1_open": "00:00",
+      "s1_close": "18:36",
+      "s2_open": "20:07",
+      "s2_close": "23:59",
+      "is_allday": false,
+      "s1_from_prev": true,
+      "s2_to_next": true
+    },
+    {
+      "date": "2026-11-15",
+      "s1_open": null,
+      "s1_close": null,
+      "s2_open": null,
+      "s2_close": null,
+      "is_allday": true,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-11-16",
+      "s1_open": null,
+      "s1_close": null,
+      "s2_open": null,
+      "s2_close": null,
+      "is_allday": true,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-11-17",
+      "s1_open": null,
+      "s1_close": null,
+      "s2_open": null,
+      "s2_close": null,
+      "is_allday": true,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-11-18",
+      "s1_open": null,
+      "s1_close": null,
+      "s2_open": null,
+      "s2_close": null,
+      "is_allday": true,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-11-19",
+      "s1_open": null,
+      "s1_close": null,
+      "s2_open": null,
+      "s2_close": null,
+      "is_allday": true,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-11-20",
+      "s1_open": null,
+      "s1_close": null,
+      "s2_open": null,
+      "s2_close": null,
+      "is_allday": true,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-11-21",
+      "s1_open": null,
+      "s1_close": null,
+      "s2_open": null,
+      "s2_close": null,
+      "is_allday": true,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-11-22",
+      "s1_open": "00:00",
+      "s1_close": "13:56",
+      "s2_open": "15:45",
+      "s2_close": "23:59",
+      "is_allday": false,
+      "s1_from_prev": true,
+      "s2_to_next": true
+    },
+    {
+      "date": "2026-11-23",
+      "s1_open": "00:00",
+      "s1_close": "14:10",
+      "s2_open": "17:02",
+      "s2_close": "03:17",
+      "is_allday": false,
+      "s1_from_prev": true,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-11-24",
+      "s1_open": "04:17",
+      "s1_close": "14:41",
+      "s2_open": "18:01",
+      "s2_close": "03:51",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-11-25",
+      "s1_open": "05:11",
+      "s1_close": "15:21",
+      "s2_open": "18:53",
+      "s2_close": "04:38",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-11-26",
+      "s1_open": "05:54",
+      "s1_close": "16:07",
+      "s2_open": "19:41",
+      "s2_close": "05:38",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-11-27",
+      "s1_open": "06:26",
+      "s1_close": "16:57",
+      "s2_open": "20:25",
+      "s2_close": "23:59",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": true
+    },
+    {
+      "date": "2026-11-28",
+      "s1_open": "00:00",
+      "s1_close": "17:53",
+      "s2_open": "21:04",
+      "s2_close": "23:59",
+      "is_allday": false,
+      "s1_from_prev": true,
+      "s2_to_next": true
+    },
+    {
+      "date": "2026-11-29",
+      "s1_open": "00:00",
+      "s1_close": "18:56",
+      "s2_open": "21:38",
+      "s2_close": "23:59",
+      "is_allday": false,
+      "s1_from_prev": true,
+      "s2_to_next": true
+    },
+    {
+      "date": "2026-11-30",
+      "s1_open": "00:00",
+      "s1_close": "20:17",
+      "s2_open": "21:59",
+      "s2_close": "23:59",
+      "is_allday": false,
+      "s1_from_prev": true,
+      "s2_to_next": true
+    },
+    {
+      "date": "2026-12-01",
+      "s1_open": null,
+      "s1_close": null,
+      "s2_open": null,
+      "s2_close": null,
+      "is_allday": true,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-12-02",
+      "s1_open": null,
+      "s1_close": null,
+      "s2_open": null,
+      "s2_close": null,
+      "is_allday": true,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-12-03",
+      "s1_open": null,
+      "s1_close": null,
+      "s2_open": null,
+      "s2_close": null,
+      "is_allday": true,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-12-04",
+      "s1_open": null,
+      "s1_close": null,
+      "s2_open": null,
+      "s2_close": null,
+      "is_allday": true,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-12-05",
+      "s1_open": null,
+      "s1_close": null,
+      "s2_open": null,
+      "s2_close": null,
+      "is_allday": true,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-12-06",
+      "s1_open": "00:00",
+      "s1_close": "14:25",
+      "s2_open": "15:45",
+      "s2_close": "23:59",
+      "is_allday": false,
+      "s1_from_prev": true,
+      "s2_to_next": true
+    },
+    {
+      "date": "2026-12-07",
+      "s1_open": "00:00",
+      "s1_close": "14:45",
+      "s2_open": "16:51",
+      "s2_close": "23:59",
+      "is_allday": false,
+      "s1_from_prev": true,
+      "s2_to_next": true
+    },
+    {
+      "date": "2026-12-08",
+      "s1_open": "00:00",
+      "s1_close": "15:14",
+      "s2_open": "17:39",
+      "s2_close": "23:59",
+      "is_allday": false,
+      "s1_from_prev": true,
+      "s2_to_next": true
+    },
+    {
+      "date": "2026-12-09",
+      "s1_open": "00:00",
+      "s1_close": "15:47",
+      "s2_open": "18:17",
+      "s2_close": "23:59",
+      "is_allday": false,
+      "s1_from_prev": true,
+      "s2_to_next": true
+    },
+    {
+      "date": "2026-12-10",
+      "s1_open": "00:00",
+      "s1_close": "16:22",
+      "s2_open": "18:49",
+      "s2_close": "23:59",
+      "is_allday": false,
+      "s1_from_prev": true,
+      "s2_to_next": true
+    },
+    {
+      "date": "2026-12-11",
+      "s1_open": "00:00",
+      "s1_close": "16:56",
+      "s2_open": "19:18",
+      "s2_close": "23:59",
+      "is_allday": false,
+      "s1_from_prev": true,
+      "s2_to_next": true
+    },
+    {
+      "date": "2026-12-12",
+      "s1_open": "00:00",
+      "s1_close": "17:32",
+      "s2_open": "19:43",
+      "s2_close": "23:59",
+      "is_allday": false,
+      "s1_from_prev": true,
+      "s2_to_next": true
+    },
+    {
+      "date": "2026-12-13",
+      "s1_open": "00:00",
+      "s1_close": "18:11",
+      "s2_open": "20:05",
+      "s2_close": "23:59",
+      "is_allday": false,
+      "s1_from_prev": true,
+      "s2_to_next": true
+    },
+    {
+      "date": "2026-12-14",
+      "s1_open": "00:00",
+      "s1_close": "18:59",
+      "s2_open": "20:21",
+      "s2_close": "23:59",
+      "is_allday": false,
+      "s1_from_prev": true,
+      "s2_to_next": true
+    },
+    {
+      "date": "2026-12-15",
+      "s1_open": null,
+      "s1_close": null,
+      "s2_open": null,
+      "s2_close": null,
+      "is_allday": true,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-12-16",
+      "s1_open": null,
+      "s1_close": null,
+      "s2_open": null,
+      "s2_close": null,
+      "is_allday": true,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-12-17",
+      "s1_open": null,
+      "s1_close": null,
+      "s2_open": null,
+      "s2_close": null,
+      "is_allday": true,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-12-18",
+      "s1_open": null,
+      "s1_close": null,
+      "s2_open": null,
+      "s2_close": null,
+      "is_allday": true,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-12-19",
+      "s1_open": null,
+      "s1_close": null,
+      "s2_open": null,
+      "s2_close": null,
+      "is_allday": true,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-12-20",
+      "s1_open": null,
+      "s1_close": null,
+      "s2_open": null,
+      "s2_close": null,
+      "is_allday": true,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-12-21",
+      "s1_open": null,
+      "s1_close": null,
+      "s2_open": null,
+      "s2_close": null,
+      "is_allday": true,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-12-22",
+      "s1_open": "00:00",
+      "s1_close": "14:03",
+      "s2_open": "16:24",
+      "s2_close": "23:59",
+      "is_allday": false,
+      "s1_from_prev": true,
+      "s2_to_next": true
+    },
+    {
+      "date": "2026-12-23",
+      "s1_open": "00:00",
+      "s1_close": "14:36",
+      "s2_open": "17:39",
+      "s2_close": "23:59",
+      "is_allday": false,
+      "s1_from_prev": true,
+      "s2_to_next": true
+    },
+    {
+      "date": "2026-12-24",
+      "s1_open": "00:00",
+      "s1_close": "15:18",
+      "s2_open": "18:41",
+      "s2_close": "23:59",
+      "is_allday": false,
+      "s1_from_prev": true,
+      "s2_to_next": true
+    },
+    {
+      "date": "2026-12-25",
+      "s1_open": "00:00",
+      "s1_close": "16:04",
+      "s2_open": "19:35",
+      "s2_close": "05:30",
+      "is_allday": false,
+      "s1_from_prev": true,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-12-26",
+      "s1_open": "06:27",
+      "s1_close": "16:52",
+      "s2_open": "20:23",
+      "s2_close": "06:12",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-12-27",
+      "s1_open": "07:19",
+      "s1_close": "17:41",
+      "s2_open": "21:03",
+      "s2_close": "07:03",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    },
+    {
+      "date": "2026-12-28",
+      "s1_open": "08:00",
+      "s1_close": "18:33",
+      "s2_open": "21:34",
+      "s2_close": "23:59",
+      "is_allday": false,
+      "s1_from_prev": false,
+      "s2_to_next": true
+    },
+    {
+      "date": "2026-12-29",
+      "s1_open": "00:00",
+      "s1_close": "19:33",
+      "s2_open": "21:55",
+      "s2_close": "23:59",
+      "is_allday": false,
+      "s1_from_prev": true,
+      "s2_to_next": true
+    },
+    {
+      "date": "2026-12-30",
+      "s1_open": "00:00",
+      "s1_close": "21:10",
+      "s2_open": "22:00",
+      "s2_close": "23:59",
+      "is_allday": false,
+      "s1_from_prev": true,
+      "s2_to_next": true
+    },
+    {
+      "date": "2026-12-31",
+      "s1_open": null,
+      "s1_close": null,
+      "s2_open": null,
+      "s2_close": null,
+      "is_allday": true,
+      "s1_from_prev": false,
+      "s2_to_next": false
+    }
+  ]
+}
