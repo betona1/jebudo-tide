@@ -45,11 +45,19 @@ class HomeViewModel @Inject constructor(
     init {
         loadData()
         startTicker()
+        viewModelScope.launch {
+            // 새 연도 물때가 GitHub에 올라왔으면 받아서 화면 갱신
+            if (tideRepository.refreshFromRemote()) loadTide()
+        }
     }
 
     private fun loadData() {
+        loadTide()
+        loadWeather()
+    }
+
+    private fun loadTide() {
         viewModelScope.launch {
-            val data = tideRepository.getTideData()
             val now = Calendar.getInstance()
             val todayStr = TideCalculator.toDateStr(now)
 
@@ -75,6 +83,9 @@ class HomeViewModel @Inject constructor(
                 videoAssetPath = if (status.isOpen) "video/hero-open.mp4" else "video/hero-closed.mp4"
             )
         }
+    }
+
+    private fun loadWeather() {
         viewModelScope.launch {
             val forecast = weatherRepository.getWeekForecast()
             val todayStr = TideCalculator.toDateStr()

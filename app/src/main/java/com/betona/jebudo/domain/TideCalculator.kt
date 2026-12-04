@@ -25,7 +25,7 @@ object TideCalculator {
         yesterdayEntry: TideEntry? = null
     ): TideStatus {
         if (entry == null) {
-            return TideStatus(isOpen = false, status = "unknown", message = "물때 데이터가 없습니다")
+            return TideStatus(isOpen = false, status = "unknown", message = "물때 데이터 준비 중 (공개되면 자동 반영)")
         }
 
         if (entry.isAllday) {
