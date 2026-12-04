@@ -11,7 +11,10 @@ import com.betona.jebudo.data.repository.TideRepository
 import com.betona.jebudo.data.repository.WeatherRepository
 import com.betona.jebudo.domain.TideCalculator
 import dagger.hilt.android.lifecycle.HiltViewModel
+import kotlinx.coroutines.flow.MutableSharedFlow
 import kotlinx.coroutines.flow.MutableStateFlow
+import kotlinx.coroutines.flow.SharedFlow
+import kotlinx.coroutines.flow.asSharedFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.launch
@@ -40,6 +43,10 @@ class CalendarViewModel @Inject constructor(
     private val _uiState = MutableStateFlow(CalendarUiState())
     val uiState: StateFlow<CalendarUiState> = _uiState.asStateFlow()
 
+    /** 물때 데이터가 없는 달/날짜를 눌렀을 때 화면에 토스트 띄우는 이벤트 */
+    private val _noDataEvent = MutableSharedFlow<Unit>(extraBufferCapacity = 1)
+    val noDataEvent: SharedFlow<Unit> = _noDataEvent.asSharedFlow()
+
     init {
         loadMonth()
         loadWeather()
@@ -67,10 +74,16 @@ class CalendarViewModel @Inject constructor(
         if (newMonth < 1) { newMonth = 12; newYear-- }
         _uiState.value = state.copy(year = newYear, month = newMonth, selectedEntry = null)
         loadMonth()
+        if (_uiState.value.monthEntries.isEmpty()) notifyNoData()
     }
 
     fun selectDate(entry: TideEntry) {
         _uiState.value = _uiState.value.copy(selectedEntry = entry)
+    }
+
+    /** 데이터 없는 날짜 클릭 */
+    fun notifyNoData() {
+        _noDataEvent.tryEmit(Unit)
     }
 
     fun clearSelection() {

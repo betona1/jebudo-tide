@@ -1,5 +1,8 @@
 package com.betona.jebudo.ui.calendar
 
+import android.content.Intent
+import android.net.Uri
+import android.widget.Toast
 import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.animation.expandVertically
 import androidx.compose.animation.shrinkVertically
@@ -22,6 +25,7 @@ import androidx.compose.runtime.*
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.text.font.FontWeight
@@ -42,6 +46,13 @@ import java.util.Calendar
 fun CalendarScreen(viewModel: CalendarViewModel = hiltViewModel()) {
     val uiState by viewModel.uiState.collectAsState()
     var showAlarmSheet by remember { mutableStateOf(false) }
+    val context = LocalContext.current
+
+    LaunchedEffect(Unit) {
+        viewModel.noDataEvent.collect {
+            Toast.makeText(context, NO_DATA_MESSAGE, Toast.LENGTH_LONG).show()
+        }
+    }
 
     Column(modifier = Modifier.fillMaxSize()) {
 
@@ -103,6 +114,11 @@ fun CalendarScreen(viewModel: CalendarViewModel = hiltViewModel()) {
 
                 Spacer(Modifier.height(4.dp))
             }
+        }
+
+        // ═══ 데이터 미공개 안내 (예: 다음 연도) ═══
+        if (uiState.monthEntries.isEmpty()) {
+            NoDataNotice()
         }
 
         // ═══ Content by View Mode ═══
@@ -217,7 +233,7 @@ private fun CalendarGridView(
                     Box(Modifier.aspectRatio(1f))
                 } else {
                     CalendarDayCell(cell, todayStr, uiState.selectedEntry?.date) {
-                        cell.first?.let { viewModel.selectDate(it) }
+                        cell.first?.let { viewModel.selectDate(it) } ?: viewModel.notifyNoData()
                     }
                 }
             }
@@ -447,7 +463,7 @@ private fun ExpandedCalendarView(
                                     Spacer(Modifier.height(80.dp))
                                 } else {
                                     ExpandedDayCell(cell, todayStr, uiState.selectedEntry?.date) {
-                                        cell.first?.let { viewModel.selectDate(it) }
+                                        cell.first?.let { viewModel.selectDate(it) } ?: viewModel.notifyNoData()
                                     }
                                 }
                             }
@@ -911,6 +927,49 @@ private fun ExpandedDateDetail(
                 Icon(Icons.Filled.CalendarMonth, null)
                 Spacer(Modifier.width(8.dp))
                 Text("방문일 지정하기", style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.Bold)
+            }
+        }
+    }
+}
+
+// ──────────────────────────────────────
+// 데이터 미공개 안내
+// ──────────────────────────────────────
+private const val OFFICE_PHONE = "031-355-3924"
+private const val NO_DATA_MESSAGE =
+    "아직 데이터가 공개되지 않았습니다.\n공개되는 대로 조치하겠습니다."
+
+@Composable
+private fun NoDataNotice() {
+    val context = LocalContext.current
+    Surface(
+        modifier = Modifier
+            .fillMaxWidth()
+            .padding(horizontal = 12.dp, vertical = 8.dp),
+        shape = RoundedCornerShape(12.dp),
+        color = MaterialTheme.colorScheme.secondaryContainer
+    ) {
+        Row(
+            modifier = Modifier.padding(12.dp),
+            verticalAlignment = Alignment.CenterVertically
+        ) {
+            Column(Modifier.weight(1f)) {
+                Text(
+                    "아직 데이터가 공개되지 않았습니다.",
+                    style = MaterialTheme.typography.titleSmall,
+                    fontWeight = FontWeight.Bold
+                )
+                Text(
+                    "공개되는 대로 조치하겠습니다.\n문의: 화성시 제부도관리사무소 $OFFICE_PHONE",
+                    style = MaterialTheme.typography.bodySmall
+                )
+            }
+            FilledTonalButton(onClick = {
+                context.startActivity(Intent(Intent.ACTION_DIAL, Uri.parse("tel:$OFFICE_PHONE")))
+            }) {
+                Icon(Icons.Filled.Call, contentDescription = null, modifier = Modifier.size(18.dp))
+                Spacer(Modifier.width(4.dp))
+                Text("전화")
             }
         }
     }
