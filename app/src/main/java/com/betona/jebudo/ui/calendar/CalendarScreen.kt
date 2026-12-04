@@ -222,21 +222,42 @@ private fun CalendarGridView(
         DayOfWeekHeader()
         Spacer(Modifier.height(4.dp))
 
-        LazyVerticalGrid(
-            columns = GridCells.Fixed(7),
-            modifier = Modifier.weight(1f),
-            verticalArrangement = Arrangement.spacedBy(2.dp),
-            horizontalArrangement = Arrangement.spacedBy(2.dp)
+        // 한 화면에 한 달: 주(week) 행들이 남은 높이를 균등 분배
+        Column(
+            modifier = Modifier.weight(1f).fillMaxWidth(),
+            verticalArrangement = Arrangement.spacedBy(2.dp)
         ) {
-            items(cells) { cell ->
-                if (cell == null) {
-                    Box(Modifier.aspectRatio(1f))
-                } else {
-                    CalendarDayCell(cell, todayStr, uiState.selectedEntry?.date) {
-                        cell.first?.let { viewModel.selectDate(it) } ?: viewModel.notifyNoData()
+            cells.chunked(7).forEach { week ->
+                Row(
+                    modifier = Modifier.weight(1f).fillMaxWidth(),
+                    horizontalArrangement = Arrangement.spacedBy(2.dp)
+                ) {
+                    week.forEach { cell ->
+                        Box(Modifier.weight(1f).fillMaxHeight()) {
+                            if (cell != null) {
+                                val prev = cell.first?.let { e ->
+                                    val idx = uiState.monthEntries.indexOf(e)
+                                    uiState.monthEntries.getOrNull(idx - 1) ?: uiState.prevMonthLastEntry
+                                }
+                                CalendarDayCell(cell, prev, todayStr, uiState.selectedEntry?.date) {
+                                    cell.first?.let { viewModel.selectDate(it) } ?: viewModel.notifyNoData()
+                                }
+                            }
+                        }
                     }
+                    repeat(7 - week.size) { Spacer(Modifier.weight(1f)) }
                 }
             }
+        }
+
+        // 범례
+        Row(
+            modifier = Modifier.fillMaxWidth().padding(vertical = 4.dp),
+            horizontalArrangement = Arrangement.Center
+        ) {
+            Text("빨간 시간 = 바닷길 통제", style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.error)
+            Spacer(Modifier.width(12.dp))
+            Text("종일 = 하루 종일 통행", style = MaterialTheme.typography.labelSmall, color = StatusAllday)
         }
 
         // Selected date detail
@@ -267,6 +288,7 @@ private fun DayOfWeekHeader() {
 @Composable
 private fun CalendarDayCell(
     cell: Pair<TideEntry?, String>,
+    prev: TideEntry?,
     todayStr: String,
     selectedDate: String?,
     onClick: () -> Unit
@@ -275,10 +297,11 @@ private fun CalendarDayCell(
     val day = dateStr.split("-")[2].toInt()
     val isToday = dateStr == todayStr
     val isSelected = dateStr == selectedDate
+    val small = MaterialTheme.typography.labelSmall.copy(fontSize = 10.sp, lineHeight = 12.sp)
 
     Box(
         modifier = Modifier
-            .aspectRatio(1f)
+            .fillMaxSize()
             .clip(RoundedCornerShape(8.dp))
             .background(
                 when {
@@ -293,22 +316,23 @@ private fun CalendarDayCell(
             )
             .clickable(onClick = onClick)
             .padding(2.dp),
-        contentAlignment = Alignment.Center
+        contentAlignment = Alignment.TopCenter
     ) {
         Column(horizontalAlignment = Alignment.CenterHorizontally) {
             Text(
                 "$day",
-                style = MaterialTheme.typography.bodyLarge,
+                style = MaterialTheme.typography.bodyMedium,
                 fontWeight = if (isToday || isSelected) FontWeight.Bold else FontWeight.Normal,
                 color = if (isToday) MaterialTheme.colorScheme.primary else MaterialTheme.colorScheme.onSurface
             )
             if (entry != null) {
-                Row(horizontalArrangement = Arrangement.spacedBy(2.dp)) {
-                    if (entry.isAllday) {
-                        Box(Modifier.size(6.dp).clip(CircleShape).background(StatusAllday))
-                    } else {
-                        if (entry.s1Open != null) Box(Modifier.size(5.dp).clip(CircleShape).background(StatusOpen))
-                        if (entry.s2Open != null) Box(Modifier.size(5.dp).clip(CircleShape).background(Sea500))
+                val closed = if (entry.isAllday) emptyList() else TideCalculator.closedWindows(entry, prev)
+                if (closed.isEmpty()) {
+                    Text("종일", style = small, color = StatusAllday, fontWeight = FontWeight.SemiBold)
+                } else {
+                    closed.forEach { (from, to) ->
+                        Text(from, style = small, color = MaterialTheme.colorScheme.error, fontWeight = FontWeight.SemiBold, maxLines = 1)
+                        Text("~$to", style = small, color = MaterialTheme.colorScheme.error, maxLines = 1)
                     }
                 }
             }

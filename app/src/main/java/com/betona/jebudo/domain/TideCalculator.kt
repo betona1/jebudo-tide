@@ -161,4 +161,40 @@ object TideCalculator {
     fun makeAlarmId(date: String, session: Int, type: String, offsetMinutes: Int): String {
         return "$date-s$session-$type-$offsetMinutes"
     }
+
+    /**
+     * 하루 중 바닷길이 막히는(통제) 시간대 목록 (HH:MM ~ HH:MM).
+     * - 열림 구간(1차/2차) 사이의 빈 시간을 계산
+     * - 닫힘 시각이 열림보다 이르면 자정을 넘겨 다음 날 닫히는 것으로 처리 (예: 19:35 ~ 05:30)
+     * - prev(전날)의 2차가 자정을 넘기면 그 시간까지는 열림으로 처리
+     */
+    fun closedWindows(entry: TideEntry, prev: TideEntry? = null): List<Pair<String, String>> {
+        if (entry.isAllday) return emptyList()
+        val day = 24 * 60
+        fun m(t: String) = toMins(t).let { if (t == "23:59") day else it }
+
+        val open = mutableListOf<Pair<Int, Int>>()
+        // 전날 밤에 열려 새벽에 닫히는 구간
+        if (prev != null && !prev.isAllday && prev.s2Open != null && prev.s2Close != null) {
+            val o = m(prev.s2Open); val c = m(prev.s2Close)
+            if (c < o) open.add(0 to c)
+        }
+        for ((o, c) in listOf(entry.s1Open to entry.s1Close, entry.s2Open to entry.s2Close)) {
+            if (o == null || c == null) continue
+            val om = m(o); val cm = m(c)
+            open.add(om to if (cm < om) day else cm)
+        }
+        if (open.none { it.second > it.first }) return emptyList()
+
+        val result = mutableListOf<Pair<String, String>>()
+        var cursor = 0
+        for ((o, c) in open.sortedBy { it.first }) {
+            if (o > cursor) result.add(fmt(cursor) to fmt(o))
+            if (c > cursor) cursor = c
+        }
+        if (cursor < day) result.add(fmt(cursor) to "24:00")
+        return result
+    }
+
+    private fun fmt(mins: Int) = "%02d:%02d".format(mins / 60, mins % 60)
 }

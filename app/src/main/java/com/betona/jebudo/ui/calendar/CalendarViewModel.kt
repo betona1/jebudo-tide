@@ -27,6 +27,8 @@ data class CalendarUiState(
     val year: Int = Calendar.getInstance().get(Calendar.YEAR),
     val month: Int = Calendar.getInstance().get(Calendar.MONTH) + 1,
     val monthEntries: List<TideEntry> = emptyList(),
+    /** 전달 마지막 날 (1일 칸의 자정 넘김 통제시간 계산용) */
+    val prevMonthLastEntry: TideEntry? = null,
     val selectedEntry: TideEntry? = null,
     val viewMode: CalendarViewMode = CalendarViewMode.CALENDAR,
     val weatherMap: Map<String, DayWeather> = emptyMap()
@@ -55,7 +57,12 @@ class CalendarViewModel @Inject constructor(
     private fun loadMonth() {
         val state = _uiState.value
         val entries = tideRepository.getMonthEntries(state.year, state.month)
-        _uiState.value = state.copy(monthEntries = entries)
+        val first = Calendar.getInstance().apply {
+            set(state.year, state.month - 1, 1)
+            add(Calendar.DAY_OF_MONTH, -1)
+        }
+        val prevLast = tideRepository.findEntry(TideCalculator.toDateStr(first))
+        _uiState.value = state.copy(monthEntries = entries, prevMonthLastEntry = prevLast)
     }
 
     private fun loadWeather() {

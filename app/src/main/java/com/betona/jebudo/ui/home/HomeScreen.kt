@@ -16,6 +16,7 @@ import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.LazyRow
 import androidx.compose.foundation.lazy.items
+import androidx.compose.foundation.lazy.itemsIndexed
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Notifications
@@ -79,7 +80,7 @@ fun HomeScreen(viewModel: HomeViewModel = hiltViewModel()) {
                 )
             }
             item {
-                ForecastRow(uiState.forecastEntries, uiState.weekForecast)
+                ForecastRow(uiState.forecastEntries, uiState.weekForecast, uiState.yesterdayEntry)
             }
         }
 
@@ -440,21 +441,21 @@ private fun TodayWeatherCard(weather: DayWeather) {
 // ---------------------------------------------------------------------------
 
 @Composable
-private fun ForecastRow(entries: List<TideEntry>, forecast: List<DayWeather>) {
+private fun ForecastRow(entries: List<TideEntry>, forecast: List<DayWeather>, yesterday: TideEntry?) {
     LazyRow(
         contentPadding = PaddingValues(horizontal = 16.dp),
         horizontalArrangement = Arrangement.spacedBy(10.dp),
         modifier = Modifier.fillMaxWidth()
     ) {
-        items(entries) { entry ->
+        itemsIndexed(entries) { i, entry ->
             val weather = forecast.find { it.date == entry.date }
-            DayForecastCard(entry, weather)
+            DayForecastCard(entry, weather, entries.getOrNull(i - 1) ?: yesterday)
         }
     }
 }
 
 @Composable
-private fun DayForecastCard(entry: TideEntry, weather: DayWeather?) {
+private fun DayForecastCard(entry: TideEntry, weather: DayWeather?, prev: TideEntry?) {
     val dateParts = entry.date.split("-")
     val dayLabel = "${dateParts[1].toInt()}/${dateParts[2].toInt()}"
 
@@ -484,7 +485,7 @@ private fun DayForecastCard(entry: TideEntry, weather: DayWeather?) {
                 )
             }
             if (!entry.isAllday) {
-                val closed = closedWindows(entry)
+                val closed = TideCalculator.closedWindows(entry, prev)
                 if (closed.isEmpty()) {
                     Text(
                         "종일",
@@ -542,23 +543,3 @@ private fun SafetyNotice() {
     }
 }
 
-/**
- * 하루 중 바닷길이 막히는(통제) 시간대 목록.
- * 열림 구간(1차/2차) 사이의 빈 시간을 계산. 예: 00:00~14:25, 15:45~23:59 열림 → [14:25~15:45]
- */
-private fun closedWindows(entry: TideEntry): List<Pair<String, String>> {
-    val open = listOfNotNull(
-        if (entry.s1Open != null && entry.s1Close != null) entry.s1Open to entry.s1Close else null,
-        if (entry.s2Open != null && entry.s2Close != null) entry.s2Open to entry.s2Close else null
-    ).sortedBy { it.first }
-    if (open.isEmpty()) return emptyList()
-
-    val result = mutableListOf<Pair<String, String>>()
-    var cursor = "00:00"
-    for ((from, to) in open) {
-        if (from > cursor) result.add(cursor to from)
-        if (to > cursor) cursor = to
-    }
-    if (cursor < "23:59") result.add(cursor to "24:00")
-    return result
-}
