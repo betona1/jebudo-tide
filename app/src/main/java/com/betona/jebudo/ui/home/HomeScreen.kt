@@ -483,13 +483,31 @@ private fun DayForecastCard(entry: TideEntry, weather: DayWeather?) {
                     fontWeight = FontWeight.Bold
                 )
             }
-            if (entry.s1Open != null) {
-                Text(
-                    entry.s1Open,
-                    style = MaterialTheme.typography.labelMedium,
-                    fontWeight = FontWeight.SemiBold,
-                    color = StatusOpen
-                )
+            if (!entry.isAllday) {
+                val closed = closedWindows(entry)
+                if (closed.isEmpty()) {
+                    Text(
+                        "종일",
+                        style = MaterialTheme.typography.labelMedium,
+                        fontWeight = FontWeight.SemiBold,
+                        color = StatusAllday
+                    )
+                } else {
+                    Text(
+                        "통제",
+                        style = MaterialTheme.typography.labelSmall,
+                        color = MaterialTheme.colorScheme.error
+                    )
+                    closed.forEach { (from, to) ->
+                        Text(
+                            "$from~$to",
+                            style = MaterialTheme.typography.labelMedium,
+                            fontWeight = FontWeight.SemiBold,
+                            color = MaterialTheme.colorScheme.error,
+                            maxLines = 1
+                        )
+                    }
+                }
             }
             if (entry.isAllday) {
                 Text(
@@ -522,4 +540,25 @@ private fun SafetyNotice() {
             color = MaterialTheme.colorScheme.onSurface.copy(alpha = 0.7f)
         )
     }
+}
+
+/**
+ * 하루 중 바닷길이 막히는(통제) 시간대 목록.
+ * 열림 구간(1차/2차) 사이의 빈 시간을 계산. 예: 00:00~14:25, 15:45~23:59 열림 → [14:25~15:45]
+ */
+private fun closedWindows(entry: TideEntry): List<Pair<String, String>> {
+    val open = listOfNotNull(
+        if (entry.s1Open != null && entry.s1Close != null) entry.s1Open to entry.s1Close else null,
+        if (entry.s2Open != null && entry.s2Close != null) entry.s2Open to entry.s2Close else null
+    ).sortedBy { it.first }
+    if (open.isEmpty()) return emptyList()
+
+    val result = mutableListOf<Pair<String, String>>()
+    var cursor = "00:00"
+    for ((from, to) in open) {
+        if (from > cursor) result.add(cursor to from)
+        if (to > cursor) cursor = to
+    }
+    if (cursor < "23:59") result.add(cursor to "24:00")
+    return result
 }
