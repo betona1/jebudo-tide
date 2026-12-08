@@ -19,6 +19,14 @@ object TideCalculator {
         return "$y-$m-$d"
     }
 
+    /**
+     * "HH:MM에 열려 다음 날 새벽까지 계속" 인 날은 데이터에 2차가 00:00~(다음날 닫힘) 으로 적힘.
+     * 이 2차는 오늘이 아니라 다음 날 새벽 구간이므로 오늘 계산에서는 제외해야 함.
+     */
+    fun s2IsNextMorning(e: TideEntry): Boolean =
+        e.s1Close == "23:59" && e.s2Open == "00:00" && !e.s2ToNext &&
+            e.s2Close != null && e.s2Close != "23:59"
+
     fun getTideStatus(
         entry: TideEntry?,
         now: Calendar = Calendar.getInstance(),
@@ -39,7 +47,9 @@ object TideCalculator {
         if (yesterdayEntry != null && yesterdayEntry.s2Open != null && yesterdayEntry.s2Close != null) {
             val ys2Open = toMins(yesterdayEntry.s2Open)
             val ys2Close = toMins(yesterdayEntry.s2Close)
-            if (ys2Close < ys2Open && currentMins <= ys2Close) {
+            // 종일 열렸다가 오늘 새벽 닫히는 경우(1차 00:00~23:59, 2차 00:00~02:36)도 자정 넘김으로 처리
+            val yWraps = ys2Close < ys2Open || s2IsNextMorning(yesterdayEntry)
+            if (yWraps && currentMins <= ys2Close) {
                 val remaining = ys2Close - currentMins
                 return makeOpenStatus(
                     remaining,
@@ -64,7 +74,7 @@ object TideCalculator {
         }
 
         // 3. 세션2 체크 (자정 넘김 포함)
-        if (entry.s2Open != null && entry.s2Close != null) {
+        if (entry.s2Open != null && entry.s2Close != null && !s2IsNextMorning(entry)) {
             val s2Open = toMins(entry.s2Open)
             val s2Close = toMins(entry.s2Close)
 
@@ -175,11 +185,17 @@ object TideCalculator {
 
         val open = mutableListOf<Pair<Int, Int>>()
         // 전날 밤에 열려 새벽에 닫히는 구간
-        if (prev != null && !prev.isAllday && prev.s2Open != null && prev.s2Close != null) {
+        // - 일반: 2차 닫힘 < 2차 열림 (예: 19:35 ~ 05:30)
+        // - 종일 열렸다가 다음 날 새벽 닫힘: 1차 00:00~23:59, 2차 00:00~02:36 형태
+        if (prev != null && !prev.isAllday && !prev.s2ToNext && prev.s2Open != null && prev.s2Close != null) {
             val o = m(prev.s2Open); val c = m(prev.s2Close)
-            if (c < o) open.add(0 to c)
+            if (c < o || s2IsNextMorning(prev)) open.add(0 to c)
         }
-        for ((o, c) in listOf(entry.s1Open to entry.s1Close, entry.s2Open to entry.s2Close)) {
+        val sessions = buildList {
+            add(entry.s1Open to entry.s1Close)
+            if (!s2IsNextMorning(entry)) add(entry.s2Open to entry.s2Close)
+        }
+        for ((o, c) in sessions) {
             if (o == null || c == null) continue
             val om = m(o); val cm = m(c)
             open.add(om to if (cm < om) day else cm)
